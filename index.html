@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jo">
+        <meta name="description" content="....">
+        <meta name="keywords" content="....">
+        <title>Calculatrice</title>
+        <link rel="icon"href="">
+        <link rel="shortcut-icon"href="">
+        <link rel="apple-touch-icon"href="">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="container">
+            <div id="board"></div>
+            <div id="clear" class="ContentCalc" onclick="ClearInf(); overflow()">C</div>
+            <div id="del" class="ContentCalc" onclick="DelInf(); overflow()">del</div>
+            <div id="percent" class="ContentCalc" onclick="EnterInf('%'); overflow()">%</div>
+            <div id="divise" class="ContentCalc" onclick="EnterInf(' / '); overflow()">/</div>
+            <div id="extra" class="ContentCalc" onclick="alert('It Will Be Available Soon')">2nd</div>
+            <div id="seven" class="ContentCalc" onclick="EnterInf('7'); overflow()">7</div>
+            <div id="eight" class="ContentCalc" onclick="EnterInf('8'); overflow()">8</div>
+            <div id="nine" class="ContentCalc" onclick="EnterInf('9'); overflow()">9</div>
+            <div id="fois" class="ContentCalc" onclick="EnterInf(' X '); overflow()">x</div>
+            <div id="OpenP" class="ContentCalc" onclick="OpenParenthese(); overflow()">(</div>
+            <div id="four" class="ContentCalc" onclick="EnterInf('4'); overflow()">4</div>
+            <div id="five" class="ContentCalc" onclick="EnterInf('5'); overflow()">5</div>
+            <div id="six" class="ContentCalc" onclick="EnterInf('6'); overflow()">6</div>
+            <div id="minus" class="ContentCalc" onclick="EnterInf('-'); overflow()">-</div>
+            <div id="CloseP" class="ContentCalc" onclick="CloseParenthese(); overflow()"; >)</div>
+            <div id="one" class="ContentCalc" onclick="EnterInf('1'); overflow()">1</div>
+            <div id="two" class="ContentCalc" onclick="EnterInf('2'); overflow()">2</div>
+            <div id="three" class="ContentCalc" onclick="EnterInf('3'); overflow()">3</div>
+            <div id="plus" class="ContentCalc" onclick="EnterInf('+'); overflow()">+</div>
+            <div id="pi" class="ContentCalc" onclick="forPi(); overflow()">π</div>
+            <div id="zero" class="ContentCalc" onclick="EnterInf('0'); overflow()">0</div>
+            <div id="virgul" class="ContentCalc" onclick="EnterInf('.'); overflow()">.</div>
+            <div id="puissace"  onclick="EnterInf('^'); overflow()">x<sup>y</sup></div>
+            <div id="equal" class="ContentCalc" onclick="OperateInf(); overflow()">=</div>
+        </div>
+
+
+    
+        
+        <script src="script.js"></script>
+    </body>
